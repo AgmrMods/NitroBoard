@@ -232,7 +232,7 @@ class NitroKeyboardView @JvmOverloads constructor(
     /** Açık alternatif penceresini ve tekrarlayan görevleri temizler. */
     fun cancelTransient() {
         stopRepeat()
-        cancelLongPress()
+        cancelLongPressTask()
         dismissPopup()
         fx.clear()
         resetKeyScales()
@@ -478,7 +478,7 @@ class NitroKeyboardView @JvmOverloads constructor(
                 if (key.type == KeyType.DELETE) {
                     stopRepeat()
                 } else {
-                    if (longPressOwner === v) cancelLongPress()
+                    if (longPressOwner === v) cancelLongPressTask()
                     val p = altPopup
                     if (longPressConsumed === v) {
                         // Uzun basış zaten işlendi (Caps Lock): bırakınca ikinci olay üretme.
@@ -498,7 +498,7 @@ class NitroKeyboardView @JvmOverloads constructor(
                 v.isPressed = false
                 releaseVisual(v)
                 stopRepeat()
-                if (longPressOwner === v) cancelLongPress()
+                if (longPressOwner === v) cancelLongPressTask()
                 if (longPressConsumed === v) longPressConsumed = null
                 if (altPopup?.owner === v) dismissPopup()
             }
@@ -588,7 +588,7 @@ class NitroKeyboardView @JvmOverloads constructor(
     }
 
     private fun scheduleLongPress(v: View, key: KeyModel) {
-        cancelLongPress()
+        cancelLongPressTask()
         val task = Runnable {
             longPressTask = null
             longPressOwner = null
@@ -605,7 +605,7 @@ class NitroKeyboardView @JvmOverloads constructor(
         uiHandler.postDelayed(task, LONG_PRESS_MS)
     }
 
-    private fun cancelLongPress() {
+    private fun cancelLongPressTask() {
         longPressTask?.let { uiHandler.removeCallbacks(it) }
         longPressTask = null
         longPressOwner = null
