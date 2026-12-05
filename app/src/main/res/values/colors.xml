@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="nitro_bg">#0A0A0A</color>
+    <color name="nitro_surface">#141417</color>
+    <color name="nitro_surface_alt">#1C1C21</color>
+    <color name="nitro_red">#FF1744</color>
+    <color name="nitro_red_dark">#C4001D</color>
+    <color name="nitro_red_stroke">#44FF1744</color>
+    <color name="nitro_text">#FFFFFF</color>
+    <color name="nitro_text_muted">#9A9AA3</color>
+    <color name="nitro_ok">#00E676</color>
+    <color name="nitro_warn">#FFB300</color>
+</resources>

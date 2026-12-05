@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="content_max_width">560dp</dimen>
+    <dimen name="key_height">48dp</dimen>
+    <dimen name="key_margin">3dp</dimen>
+    <dimen name="key_corner">8dp</dimen>
+    <dimen name="key_text_size">20sp</dimen>
+    <dimen name="key_text_size_special">15sp</dimen>
+    <dimen name="keyboard_header_height">22dp</dimen>
+    <dimen name="keyboard_side_padding">4dp</dimen>
+    <dimen name="keyboard_bottom_padding">6dp</dimen>
+</resources>

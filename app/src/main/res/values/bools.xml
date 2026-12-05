@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Telefon: kompakt düzen -->
+    <bool name="keyboard_wide">false</bool>
+</resources>

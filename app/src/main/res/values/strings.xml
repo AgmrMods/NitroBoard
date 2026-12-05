@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NitroBoard</string>
+    <string name="ime_name">NitroBoard</string>
+
+    <string name="logo_nitro">NITRO</string>
+    <string name="logo_board">BOARD</string>
+    <string name="tagline">GAMING KEYBOARD</string>
+
+    <string name="status_label">KLAVYE DURUMU</string>
+    <string name="status_ready">HAZIR</string>
+    <string name="status_ready_desc">NitroBoard şu an varsayılan klavyen. Herhangi bir uygulamada yazmaya başlayabilirsin.</string>
+    <string name="status_almost">NEREDEYSE HAZIR</string>
+    <string name="status_almost_desc">NitroBoard etkin. Şimdi onu varsayılan klavye olarak seç.</string>
+    <string name="status_setup">KURULUM GEREKLİ</string>
+    <string name="status_setup_desc">Android ayarlarında NitroBoard anahtarını aç, ardından varsayılan klavye olarak seç.</string>
+
+    <string name="step1_todo">Klavye etkin değil</string>
+    <string name="step1_done">Klavye etkin</string>
+    <string name="step2_todo">Varsayılan klavye değil</string>
+    <string name="step2_done">Varsayılan klavye olarak seçili</string>
+
+    <string name="btn_enable">1 · KLAVYEYİ ETKİNLEŞTİR</string>
+    <string name="btn_select">2 · NITROBOARD\'U SEÇ</string>
+    <string name="toast_enable_first">Önce NitroBoard\'u etkinleştirmelisin.</string>
+    <string name="toast_settings_error">Ayarlar açılamadı.</string>
+
+    <string name="settings_label">KLAVYE AYARLARI</string>
+    <string name="settings_desc">Android klavye listesini ve uygulama bilgilerini buradan açabilirsin.</string>
+    <string name="btn_ime_settings">ANDROID KLAVYE AYARLARI</string>
+    <string name="btn_app_info">UYGULAMA BİLGİSİ</string>
+
+    <string name="theme_label">TEMA AYARLARI</string>
+    <string name="theme_desc">Klavye temasını seç. Yeni tema, klavye bir sonraki açıldığında uygulanır.</string>
+    <string name="theme_active">AKTİF</string>
+
+    <string name="fx_label">ETKİLEŞİM AYARLARI</string>
+    <string name="fx_desc">Tuş animasyonları, dokunma efektleri, ses ve titreşim. Değişiklikler klavyeye anında uygulanır.</string>
+    <string name="fx_key_animations">Tuş animasyonları</string>
+    <string name="fx_key_animations_desc">Basınca küçülme ve kırmızı neon parlama</string>
+    <string name="fx_touch_effects">Dokunma efektleri</string>
+    <string name="fx_touch_effects_desc">Neon kırmızı ripple dalgası</string>
+    <string name="fx_sound">Tuş sesi</string>
+    <string name="fx_sound_desc">Mekanik klavye sesi</string>
+    <string name="fx_volume">Ses seviyesi</string>
+    <string name="fx_haptic">Titreşim</string>
+    <string name="fx_haptic_desc">Tuşa basınca hafif titreşim</string>
+    <string name="fx_haptic_level">Titreşim yoğunluğu</string>
+    <string name="fx_haptic_unsupported">Bu cihazda titreşim motoru yok; titreşim kullanılamıyor.</string>
+    <string name="fx_level_light">Hafif</string>
+    <string name="fx_level_medium">Orta</string>
+    <string name="fx_level_strong">Güçlü</string>
+
+    <string name="rgb_label">RGB AYDINLATMA</string>
+    <string name="rgb_desc">Neon RGB ışıklandırma doğrudan klavyede çalışır. Önizlemeye dokunarak ışık dalgasını dene. Değişiklikler klavyeye anında uygulanır.</string>
+    <string name="rgb_preview_cd">RGB önizlemesi</string>
+    <string name="rgb_enable">RGB aydınlatma</string>
+    <string name="rgb_enable_desc">Kapalıyken klavye klasik temasına döner ve hiçbir RGB animasyonu çalışmaz</string>
+    <string name="rgb_themes">Hazır temalar</string>
+    <string name="rgb_effects">Efekt</string>
+    <string name="rgb_color_picker">Renk seçici</string>
+    <string name="rgb_custom">Özel renk oluştur</string>
+    <string name="rgb_hue">Ton</string>
+    <string name="rgb_saturation">Doygunluk</string>
+    <string name="rgb_tuning">Ayarlar</string>
+    <string name="rgb_speed">Animasyon hızı</string>
+    <string name="rgb_brightness">Parlaklık</string>
+    <string name="rgb_wave">Işık dalgası</string>
+    <string name="rgb_wave_desc">Tuşa basınca dalga, tüm efektlerin üzerine eklenir</string>
+    <string name="rgb_perf">Performans modu</string>
+    <string name="rgb_perf_desc">Düşük donanım için: 15 kare/sn, dış parıltı kapalı. Android pil tasarrufu açıkken otomatik devreye girer</string>
+    <string name="rgb_custom_theme">Özel renk</string>
+
+    <string name="test_label">KLAVYEYİ DENE</string>
+    <string name="test_hint">Buraya yazarak NitroBoard\'u test et…</string>
+
+    <string name="footer">NitroBoard v0.4.0 · Aşama 4: RGB ve neon aydınlatma sistemi</string>
+
+    <string name="key_go">Git</string>
+    <string name="key_search">Ara</string>
+    <string name="key_send">Gönder</string>
+    <string name="key_next">İleri</string>
+    <string name="key_done">Bitti</string>
+</resources>
