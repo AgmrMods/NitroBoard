@@ -1,0 +1,17 @@
+name: Fix
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  fix:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Duzelt
+        run: |
+          sed -i 's/\bcancelLongPress\b/cancelLongPressTask/g' app/src/main/java/com/nitroboard/keyboard/keyboard/NitroKeyboardView.kt
+          git config user.name "github-actions"
+          git config user.email "actions@github.com"
+          git add -A
+          git commit -m "cancelLongPress adi duzeltildi"
+          git push
